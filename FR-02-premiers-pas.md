@@ -29,9 +29,20 @@ La taille d'un vêtement trouvé est **inconnue**. Clic droit, puis **Lire l'ét
 - sinon, il devine seulement : « un peu serré », « très ample »… ;
 - un vêtement dans un cadavre, un meuble ou un véhicule à portée est lu **sur place**, sans être pris ; au sol, il est d'abord ramassé.
 
-Sur un cadavre, le sous-menu propose **Les vêtements sélectionnés**, **Tous les vêtements de ce cadavre** et **Tous les vêtements des cadavres à proximité** (chaussures comprises). Les lectures groupées sautent les tailles connues et les indices qu'on ne peut pas améliorer avec son niveau actuel.
+Sur un cadavre, le sous-menu propose **Les vêtements sélectionnés**, **Tous les vêtements de ce cadavre** et **Tous les vêtements des cadavres et conteneurs à proximité** (chaussures comprises). Dans une armoire, une commode ou tout autre conteneur, la deuxième option devient **Tous les vêtements de ce conteneur**. Les lectures groupées sautent les tailles connues et les indices qu'on ne peut pas améliorer avec son niveau actuel.
 
 ![Lire l'étiquette sur un cadavre](https://raw.githubusercontent.com/cyberbobjr/MyTailorIsRich/main/docs/images/screenshots/shot6.png)
+
+### Avec un mètre ruban
+
+Avec un **mètre ruban** dans l'inventaire (l'outil du jeu de base), l'option devient **Mesurer au
+ruban** : la taille exacte est lue quel que soit votre niveau de Couture, et deux fois plus vite.
+Les lectures groupées reprennent alors les vêtements dont vous n'aviez qu'un indice.
+
+Clic droit sur le mètre ruban lui-même pour **Prendre les mesures** : sur vous, ou sur un joueur
+juste à côté. Votre personnage dit à voix haute sa taille de vêtement et sa pointure. Rien n'est
+enregistré, et vous restez libre de coudre la taille que vous voulez : le ruban renseigne, il
+n'impose rien.
 
 Une taille connue s'ajoute au nom de l'objet dans l'inventaire et s'affiche dans son infobulle, avec l'ajustement sur vous :
 
@@ -48,6 +59,10 @@ Les vêtements d'un même zombie ont des tailles proches : la même le plus souv
 | 3 tailles ou plus trop petit | Impossible à enfiler. |
 
 Si le personnage prend du poids, les vêtements devenus impossibles à porter sont retirés. Le personnage dit pourquoi.
+
+Vous êtes prévenu avant : à moins d'un kilo de la taille suivante, le personnage dit que ça commence
+à serrer (ou à flotter), et l'infobulle de ce qu'il porte le répète. Au changement de taille, il
+annonce la nouvelle.
 
 ## Ensuite
 

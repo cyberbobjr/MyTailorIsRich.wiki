@@ -29,9 +29,19 @@ A garment you find has an **unknown** size. Right-click it and choose **Check cl
 - Otherwise they only guess: "a bit tight", "very loose"…
 - Clothes in a corpse, a piece of furniture or a vehicle within reach are checked **in place**, without taking them. Clothes on the floor are picked up first.
 
-On a corpse, the submenu offers **Selected clothes**, **All clothes on this corpse** and **All clothes on nearby corpses** (shoes included). Group checks skip known sizes and hints you can't improve at your current level.
+On a corpse, the submenu offers **Selected clothes**, **All clothes on this corpse** and **All clothes on nearby corpses and in nearby containers** (shoes included). In a wardrobe, a dresser or any other container, the second option becomes **All clothes in this container**. Group checks skip known sizes and hints you can't improve at your current level.
 
 ![Check clothes size on a corpse](https://raw.githubusercontent.com/cyberbobjr/MyTailorIsRich/main/docs/images/screenshots/shot6.png)
+
+### With a tape measure
+
+Carry a **Tape Measure** (the vanilla tool) and the option becomes **Measure with tape**: the exact
+size is read whatever your Tailoring level, and twice as fast. Group checks then include the
+garments you could only guess at before.
+
+Right-click the tape measure itself for **Take measurements**: on yourself, or on a player standing
+next to you. Your character says their clothing size and shoe size out loud. Nothing is written
+down, and you can still sew any size you like: the tape only tells you what to aim for.
 
 A known size is added to the item's name in the inventory and shown in its tooltip, with how it fits you:
 
@@ -48,6 +58,10 @@ Clothes on the same zombie are close in size: same size most of the time, otherw
 | 3 sizes or more too small | Can't be put on. |
 
 If you gain weight, clothes that no longer fit come off. Your character says why.
+
+You are warned before that happens: within a kilo of the next size, your character says their
+clothes are starting to feel tight (or loose), and the tooltip of what they wear says the same.
+When the size actually changes, they announce the new one.
 
 ## Next steps
 
